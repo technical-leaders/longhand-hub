@@ -29,6 +29,20 @@ Start a new session after installing.
 | `review performance` | Which of your skills and instructions help, overlap, or need fixing |
 | `track ROI` | Human hours saved by AI work in the last week, with low, central and high estimates |
 
+## See it work
+
+Real runs, from no Longhand installed to a roadmap, on the [sample week](demo/my-week.md).
+
+**Codex**
+
+![Longhand installed and run in Codex](demo/demo-codex.gif)
+
+**Claude Code**
+
+![Longhand installed and run in Claude Code](demo/demo-claude.gif)
+
+Re-record with `demo/record-codex.sh` or `demo/record-claude.sh` under `asciinema rec`.
+
 ## What's in the hub
 
 | Plugin | Skill | For |
