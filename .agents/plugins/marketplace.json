@@ -1,0 +1,32 @@
+{
+  "interface": {
+    "displayName": "Longhand Skills Hub"
+  },
+  "name": "longhand-hub",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "longhand-hub-router",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./longhand-hub-router",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "longhand-skills",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./longhand-skills",
+        "source": "local"
+      }
+    }
+  ]
+}

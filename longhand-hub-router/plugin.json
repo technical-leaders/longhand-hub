@@ -1,0 +1,16 @@
+{
+  "description": "Finds the Longhand Skills Hub skill that fits a request, for your app and role, and loads or installs it.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#1F6F5C",
+        "category": "Productivity",
+        "developerName": "Technical Leaders",
+        "displayName": "Longhand Skills Hub: find a skill",
+        "shortDescription": "Finds the Longhand Skills Hub skill that fits a request, for your app and role, and loads or installs it."
+      }
+    }
+  },
+  "name": "longhand-hub-router",
+  "version": "0.1.0"
+}

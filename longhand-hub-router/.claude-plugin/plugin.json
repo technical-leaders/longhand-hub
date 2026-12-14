@@ -1,0 +1,9 @@
+{
+  "author": {
+    "name": "Technical Leaders"
+  },
+  "description": "Finds the Longhand Skills Hub skill that fits a request, for your app and role, and loads or installs it.",
+  "displayName": "Longhand Skills Hub: find a skill",
+  "name": "longhand-hub-router",
+  "version": "0.1.0"
+}

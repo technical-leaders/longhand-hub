@@ -1,0 +1,19 @@
+{
+  "description": "Longhand Skills Hub: every plugin this hub publishes.",
+  "name": "longhand-hub",
+  "owner": {
+    "name": "Technical Leaders"
+  },
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "longhand-hub-router",
+      "source": "./longhand-hub-router"
+    },
+    {
+      "category": "Productivity",
+      "name": "longhand-skills",
+      "source": "./longhand-skills"
+    }
+  ]
+}
