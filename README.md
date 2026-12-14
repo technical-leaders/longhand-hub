@@ -25,7 +25,7 @@ Start a new session after installing.
 
 | Ask your agent | What you get |
 |---|---|
-| `$longhand roadmap` (Codex) or `/longhand roadmap` (Claude Code) | Where you are the bottleneck, and what an agent could take over |
+| `$longhand roadmap` (Codex) or `/longhand-skills:longhand roadmap` (Claude Code) | Where you are the bottleneck, and what an agent could take over |
 | `review performance` | Which of your skills and instructions help, overlap, or need fixing |
 | `track ROI` | Human hours saved by AI work in the last week, with low, central and high estimates |
 
