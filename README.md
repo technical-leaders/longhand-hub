@@ -5,33 +5,64 @@ Install once, then ask your agent in plain words.
 
 ## Install
 
-**Codex**
+**Codex** (paste in a terminal)
 
 ```sh
-codex plugin marketplace add technical-leaders/longhand-hub
-codex plugin add longhand-skills@longhand-hub
+codex plugin marketplace add technical-leaders/longhand-hub && codex plugin add longhand-skills@longhand-hub
 ```
 
-**Claude Code**
+**Claude Code** (paste in a terminal)
 
 ```sh
-claude plugin marketplace add technical-leaders/longhand-hub
-claude plugin install longhand-skills@longhand-hub
+claude plugin marketplace add technical-leaders/longhand-hub && claude plugin install longhand-skills@longhand-hub
 ```
 
-Start a new session after installing.
+**Codex app**: Settings → Plugins → Add → Add a marketplace → `technical-leaders/longhand-hub` → Longhand → Install.
+
+**Claude app**: Plugins → Add → Add marketplace → `technical-leaders/longhand-hub` → Sync → Longhand → Add.
+
+Start a new chat after installing.
 
 ## Try it
 
-| Ask your agent | What you get |
+Type **Longhand roadmap**. That is all.
+
+Longhand asks once whether it may read a summary of your last 7 days of sessions in that app on this computer: your own messages and the agent's final replies, with secrets removed, at most 60 sessions. The summary becomes part of the chat, so it goes to the model provider like anything you paste. Say no, or use the Claude app, and it asks you three short questions instead.
+
+You get the same four parts every time:
+
+- **Where work waits on you**: up to three things, with hours a week, each marked counted or estimate.
+- **Pilot**: one thing to hand to an agent, its first step and a success test with a date.
+- **Check back**: when to ask "Longhand track ROI" to measure it.
+- A saved copy, `longhand-roadmap-<date>.md`, where the app can write files.
+
+| Ask | What you get |
 |---|---|
-| `$longhand roadmap` (Codex) or `/longhand-skills:longhand roadmap` (Claude Code) | Where you are the bottleneck, and what an agent could take over |
-| `review performance` | Which of your skills and instructions help, overlap, or need fixing |
-| `track ROI` | Human hours saved by AI work in the last week, with low, central and high estimates |
+| `Longhand roadmap` | Where you are the bottleneck, and one pilot an agent could take over |
+| `Longhand review performance` | Which of your skills and instructions help, overlap, or need fixing |
+| `Longhand track ROI` | Human hours saved by AI work in the last week, with low, central and high estimates |
+
+Shortcuts: `$longhand` in Codex, `/longhand` in Claude Code and the Claude app.
+
+## Update
+
+Type **Longhand update**. For a plugin install it runs the app's plugin manager and reports the version it reads back; the desktop apps sync from Plugins. Copies installed some other way update from the official release at technical-leaders.com.
+
+**On 1.1.1?** That version updates only from the official release, so "Longhand update" reports it unavailable. Move to 1.2.0 once with the plugin manager, then start a new chat; from 1.2.0 on, "Longhand update" works on its own.
+
+```sh
+codex plugin marketplace upgrade longhand-hub && codex plugin add longhand-skills@longhand-hub
+```
+
+```sh
+claude plugin marketplace update longhand-hub && claude plugin update longhand-skills@longhand-hub
+```
+
+In the desktop apps: Plugins → `longhand-hub` → Sync.
 
 ## See it work
 
-Real runs, from no Longhand installed to a roadmap, on the [sample week](demo/my-week.md).
+Real runs, from no Longhand installed to a roadmap. Recorded on 1.1.1, which read a [sample week](demo/my-week.md) from a file; 1.2.0 reads your own sessions instead, and its recordings replace these.
 
 **Codex**
 
@@ -41,13 +72,16 @@ Real runs, from no Longhand installed to a roadmap, on the [sample week](demo/my
 
 ![Longhand installed and run in Claude Code](demo/demo-claude.gif)
 
+Full-length videos: [Codex](demo/demo-codex.mp4) (60s), [Claude Code](demo/demo-claude.mp4) (79s).
+Desktop apps: [Codex app](demo/demo-codex-app.mp4) (160s), [Claude app](demo/demo-claude-app.mp4) (128s).
 Re-record with `demo/record-codex.sh` or `demo/record-claude.sh` under `asciinema rec`.
 
 ## What's in the hub
 
 | Plugin | Skill | For |
 |---|---|---|
-| `longhand-skills` | `longhand`: roadmap, review performance, track ROI | everyone |
-| `longhand-hub-router` | `longhand-hub`: "is there a skill for…" finds and installs the right one | everyone |
+| `longhand-skills` | `longhand`: roadmap, review performance, track ROI, update | everyone |
+
+Coming with more skills: `longhand-hub-router` finds the right skill once the hub holds three or more. It is published now; [INSTALL.md](INSTALL.md) lists it.
 
 [INSTALL.md](INSTALL.md) has every install line, Claude Desktop included.

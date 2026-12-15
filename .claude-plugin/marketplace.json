@@ -7,13 +7,13 @@
   "plugins": [
     {
       "category": "Productivity",
-      "name": "longhand-hub-router",
-      "source": "./longhand-hub-router"
+      "name": "longhand-skills",
+      "source": "./longhand-skills"
     },
     {
       "category": "Productivity",
-      "name": "longhand-skills",
-      "source": "./longhand-skills"
+      "name": "longhand-hub-router",
+      "source": "./longhand-hub-router"
     }
   ]
 }
