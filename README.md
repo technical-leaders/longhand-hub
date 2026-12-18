@@ -62,7 +62,7 @@ In the Claude app: Plugins → Longhand → ⋯ → Check for updates → Update
 
 ## See it work
 
-Real runs, from no Longhand installed to a roadmap. The Claude app video is 1.2.1: Longhand asks before searching past chats, is told no, and builds the roadmap from three answers. The others are 1.1.1, which read a [sample week](demo/my-week.md) from a file; their 1.2.1 recordings will replace them.
+Real runs ending in a roadmap. The desktop app videos are 1.2.1: Longhand asks before reading your history (past chats and memory in the Claude app, local sessions in the Codex app), is told no, and builds the roadmap from three answers. The terminal recordings are 1.1.1, which read a [sample week](demo/my-week.md) from a file; their 1.2.1 recordings will replace them.
 
 **Codex**
 
@@ -73,7 +73,7 @@ Real runs, from no Longhand installed to a roadmap. The Claude app video is 1.2.
 ![Longhand installed and run in Claude Code](demo/demo-claude.gif)
 
 Full-length videos: [Codex](demo/demo-codex.mp4) (60s), [Claude Code](demo/demo-claude.mp4) (79s).
-Desktop apps: [Codex app](demo/demo-codex-app.mp4) (160s), [Claude app](demo/demo-claude-app.mp4) (170s, 1.2.1).
+Desktop apps: [Codex app](demo/demo-codex-app.mp4) (288s, 1.2.1), [Claude app](demo/demo-claude-app.mp4) (170s, 1.2.1).
 Re-record with `demo/record-codex.sh` or `demo/record-claude.sh` under `asciinema rec`.
 
 ## What's in the hub
