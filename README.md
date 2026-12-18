@@ -27,7 +27,7 @@ Start a new chat after installing.
 
 Type **Longhand roadmap**. That is all.
 
-Longhand asks once whether it may read a summary of your last 7 days of sessions in that app on this computer: your own messages and the agent's final replies, with secrets removed, at most 60 sessions. The summary becomes part of the chat, so it goes to the model provider like anything you paste. Say no, or use the Claude app, and it asks you three short questions instead.
+Longhand asks once whether it may read a summary of your last 7 days of sessions in that app on this computer: your own messages and the agent's final replies, with secrets removed, at most 60 sessions. The summary becomes part of the chat, so it goes to the model provider like anything you paste. In the Claude app it asks instead whether it may search your past chats and saved memory there. Say no and it asks you three short questions.
 
 You get the same four parts every time:
 
@@ -46,9 +46,9 @@ Shortcuts: `$longhand` in Codex, `/longhand` in Claude Code and the Claude app.
 
 ## Update
 
-Type **Longhand update**. For a plugin install it runs the app's plugin manager and reports the version it reads back; the desktop apps sync from Plugins. Copies installed some other way update from the official release at technical-leaders.com.
+Type **Longhand update**. In Claude Code and Codex it runs the plugin manager and reports the version it reads back. In the Claude app it tells you where to click: Plugins → Longhand → ⋯ → Check for updates → Update. Copies installed some other way update from the official release at technical-leaders.com.
 
-**On 1.1.1?** That version updates only from the official release, so "Longhand update" reports it unavailable. Move to 1.2.0 once with the plugin manager, then start a new chat; from 1.2.0 on, "Longhand update" works on its own.
+**On 1.1.1?** That version updates only from the official release, so "Longhand update" reports it unavailable. Move to the current version once with the plugin manager, then start a new chat; from then on, "Longhand update" works on its own.
 
 ```sh
 codex plugin marketplace upgrade longhand-hub && codex plugin add longhand-skills@longhand-hub
@@ -58,7 +58,7 @@ codex plugin marketplace upgrade longhand-hub && codex plugin add longhand-skill
 claude plugin marketplace update longhand-hub && claude plugin update longhand-skills@longhand-hub
 ```
 
-In the desktop apps: Plugins → `longhand-hub` → Sync.
+In the Claude app: Plugins → Longhand → ⋯ → Check for updates → Update. In the Codex app: Plugins → `longhand-hub` → Sync.
 
 ## See it work
 
